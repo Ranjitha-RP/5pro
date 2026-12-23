@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 remotechanegdes
+=======
+sdegfhjnkml,;.
+>>>>>>> 7b028920cb0b117de333d22f6d3147b44f4706c1
